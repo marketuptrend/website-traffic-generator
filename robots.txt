@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marketuptrend.github.io/website-traffic-generator/sitemap.xml
